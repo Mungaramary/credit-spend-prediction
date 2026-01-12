@@ -7,7 +7,7 @@ This project demonstrates how machine learning outputs can be translated into **
 ---
 
 ## 🚀 Live Application
-*(Streamlit Cloud deployment link goes here)*
+*(https://credit-spend-prediction-rdhsuzgsxdjcjxrymqjzkw.streamlit.app/)*
 
 ---
 
